@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privatlivspolitik · Kitchenly</title>
+<meta name="description" content="Sådan håndterer Kitchenly-appen til iPhone dine data: dit køkken, billeder af opskrifter, stregkoder og sletning af konto.">
+<link rel="icon" type="image/png" href="/kitchenly/icon.png">
+<link rel="apple-touch-icon" href="/kitchenly/icon.png">
+<link rel="alternate" hreflang="en" href="https://nicolajhansen97.github.io/kitchenly/privacy/">
+<style>
+  :root { --ink: #10231a; --muted: #4b6357; --green: #0f8a57; --mint: #e8fbf1; --line: #d5efe1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink);
+         background: linear-gradient(160deg, #c9f7dd 0%, #f2fdf7 45%, #ffffff 100%) fixed; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; color: var(--green); text-decoration: none; }
+  .brand img { width: 36px; height: 36px; border-radius: 9px; }
+  .lang { color: var(--green); font-weight: 600; text-decoration: none; padding: 10px 4px; }
+  article { background: rgba(255,255,255,.85); border: 1px solid var(--line); border-radius: 24px; padding: 28px 24px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; }
+  .updated { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; }
+  .lead { font-size: 18px; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  a { color: var(--green); }
+  footer { margin-top: 20px; text-align: center; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+<header><a class="brand" href="/kitchenly/da/"><img src="/kitchenly/icon.png" alt="">Kitchenly</a><a class="lang" href="/kitchenly/privacy/" hreflang="en">English</a></header>
+<article>
+<h1>Privatlivspolitik</h1>
+<p class="updated">Senest opdateret 9. december 2026</p>
+
+<p class="lead">Kitchenly hjælper dig med at holde styr på maden i dit køkken. Her kan du læse, hvad appen gemmer, hvorfor, og hvem der hjælper med at drive den. Kort sagt: vi gemmer kun det, appen skal bruge for at virke, der er ingen reklamer eller sporing, og dine data bliver aldrig solgt.</p>
+
+<h2>Hvem er ansvarlig</h2>
+<p>Kitchenly er lavet af en uafhængig udvikler, som er dataansvarlig. Spørgsmål og henvendelser: <a href="mailto:nicolajdeveloper@gmail.com">nicolajdeveloper@gmail.com</a>.</p>
+
+<h2>Hvad Kitchenly gemmer</h2>
+<ul>
+<li><strong>Din konto:</strong> dit navn, din e-mailadresse og din adgangskode. Adgangskoden gemmes kun som en sikker hash.</li>
+<li><strong>Dit køkken:</strong> dine steder og zoner, de varer du tilføjer (navn, mængde, datoer, noter), hvad du har brugt eller smidt ud, dine indkøbslister og de opskrifter du gemmer.</li>
+<li><strong>Husstande:</strong> hvis du opretter eller bliver medlem af en husstand, kan medlemmerne se det fælles køkken og hinandens navn og e-mailadresse. Invitationskoder gemmes, så hver kode kun kan bruges én gang.</li>
+</ul>
+<p>Oplysningerne bruges kun til at levere appen til dig — det er det, du tilmelder dig, når du opretter en konto.</p>
+
+<h2>Gemmes kun på din telefon</h2>
+<p>Dine indstillinger for sprog, datoer og valuta samt dine påmindelser. Påmindelser om udløbsdatoer er notifikationer, som planlægges på telefonen; ingen server sender dem.</p>
+
+<h2>Når data forlader appen</h2>
+<ul>
+<li><strong>Billeder af opskrifter.</strong> Når du tager et billede af en opskrift, sendes billederne til Kitchenlys opskriftsserver og derfra til en AI-tjeneste (Cloudflare Workers AI), som læser dem. Billederne gemmes ikke; kun den opskrift, du vælger at gemme, bliver gemt. For at håndhæve den daglige grænse tæller serveren, hvor mange opskrifter du læser, og sletter tallet efter to dage.</li>
+<li><strong>Stregkoder.</strong> Når du scanner en stregkode, sendes kun stregkodens nummer til Open Food Facts for at slå varen op.</li>
+<li><strong>E-mails.</strong> Koder til at bekræfte din e-mailadresse og nulstille din adgangskode sendes af vores login-udbyder.</li>
+</ul>
+
+<h2>Hvem hjælper med at drive Kitchenly</h2>
+<ul>
+<li>Neon — database og login. Dine data opbevares i London, Storbritannien.</li>
+<li>Cloudflare — opskriftsserveren og den AI, der læser billeder af opskrifter.</li>
+<li>Expo — leverer opdateringer til appen. Expo ser din enheds IP-adresse og appens version, når appen tjekker for en opdatering.</li>
+<li>Open Food Facts — en åben produktdatabase. Modtager kun stregkodenumre.</li>
+<li>Apple — distribuerer appen.</li>
+</ul>
+<p>De behandler kun data for at levere deres tjeneste til Kitchenly.</p>
+
+<h2>Det gør vi ikke</h2>
+<p>Ingen reklamer, ingen analyseværktøjer og ingen sporing på tværs af andre apps eller hjemmesider. Dine data bliver aldrig solgt eller delt til markedsføring.</p>
+
+<h2>Hvor længe gemmer vi dem</h2>
+<p>Så længe du har en konto. Varer, du har brugt eller smidt ud, gemmes som dit køkkens historik, indtil du sletter din konto. Opskriftsserverens tekniske logs indeholder ingen billeder eller navne og slettes efter få dage.</p>
+
+<h2>Slet din konto</h2>
+<p>Åbn <strong>Profil → Slet konto</strong> i appen. Din konto, dit eget køkken, dine indkøbslister og opskrifter slettes med det samme. Deler du en husstand med andre, forlader du den, og det, du har lagt i det fælles køkken, bliver hos dem. Sikkerhedskopier hos vores databaseudbyder kan indeholde en kopi i kort tid, før de overskrives.</p>
+
+<h2>Dine rettigheder</h2>
+<p>Du kan få en kopi af dine data, få dem rettet eller slettet, eller gøre indsigelse mod, hvordan de bruges — skriv til <a href="mailto:nicolajdeveloper@gmail.com">nicolajdeveloper@gmail.com</a>. Du kan også klage til Datatilsynet.</p>
+
+<h2>Børn</h2>
+<p>Kitchenly er ikke beregnet til børn under 13 år.</p>
+
+<h2>Ændringer</h2>
+<p>Hvis politikken ændres, opdateres denne side og datoen øverst.</p>
+</article>
+<footer><a href="/kitchenly/da/">Hjælp og support</a></footer>
+</main>
+</body>
+</html>
